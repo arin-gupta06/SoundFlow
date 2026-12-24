@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1200" viewBox="0 0 1920 1200" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="960" y1="0" x2="960" y2="810" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#090A17"/>
+      <stop offset="0.42" stop-color="#17182C"/>
+      <stop offset="0.72" stop-color="#34304D"/>
+      <stop offset="1" stop-color="#6B526A"/>
+    </linearGradient>
+    <radialGradient id="moonGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1438 276) rotate(90) scale(345)">
+      <stop stop-color="#EDE5FF" stop-opacity="0.52"/>
+      <stop offset="0.34" stop-color="#B7A2ED" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#8A72C9" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="moon" x1="1374" y1="197" x2="1497" y2="356" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF9FF"/>
+      <stop offset="1" stop-color="#C9BCEB"/>
+    </linearGradient>
+    <linearGradient id="farMountain" x1="960" y1="520" x2="960" y2="825" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#312F4A"/>
+      <stop offset="1" stop-color="#151725"/>
+    </linearGradient>
+    <linearGradient id="nearMountain" x1="960" y1="620" x2="960" y2="930" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#171925"/>
+      <stop offset="1" stop-color="#090B11"/>
+    </linearGradient>
+    <linearGradient id="water" x1="960" y1="745" x2="960" y2="1200" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#23263A"/>
+      <stop offset="0.42" stop-color="#111522"/>
+      <stop offset="1" stop-color="#080A10"/>
+    </linearGradient>
+    <linearGradient id="reflection" x1="1440" y1="710" x2="1440" y2="1190" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D6C8F1" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#8B79B7" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="mist" x1="960" y1="660" x2="960" y2="872" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C7BED8" stop-opacity="0"/>
+      <stop offset="0.53" stop-color="#C7BED8" stop-opacity="0.11"/>
+      <stop offset="1" stop-color="#C7BED8" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="blurLarge" x="1000" y="-160" width="880" height="880" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="45"/>
+    </filter>
+    <filter id="blurMist" x="-80" y="590" width="2080" height="350" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+  </defs>
+
+  <rect width="1920" height="1200" fill="url(#sky)"/>
+  <ellipse cx="1438" cy="276" rx="345" ry="345" fill="url(#moonGlow)" filter="url(#blurLarge)"/>
+
+  <g fill="#F4EFFF">
+    <circle cx="176" cy="152" r="1.5" fill-opacity="0.72"/>
+    <circle cx="293" cy="242" r="1" fill-opacity="0.46"/>
+    <circle cx="388" cy="96" r="1.8" fill-opacity="0.58"/>
+    <circle cx="515" cy="320" r="1" fill-opacity="0.45"/>
+    <circle cx="649" cy="178" r="1.4" fill-opacity="0.7"/>
+    <circle cx="789" cy="75" r="1" fill-opacity="0.55"/>
+    <circle cx="930" cy="272" r="1.7" fill-opacity="0.6"/>
+    <circle cx="1054" cy="138" r="1" fill-opacity="0.52"/>
+    <circle cx="1169" cy="361" r="1.3" fill-opacity="0.48"/>
+    <circle cx="1296" cy="100" r="1.5" fill-opacity="0.6"/>
+    <circle cx="1582" cy="94" r="1" fill-opacity="0.52"/>
+    <circle cx="1708" cy="218" r="1.6" fill-opacity="0.63"/>
+    <circle cx="1810" cy="126" r="1" fill-opacity="0.45"/>
+    <circle cx="96" cy="410" r="1" fill-opacity="0.4"/>
+    <circle cx="742" cy="395" r="1.2" fill-opacity="0.43"/>
+    <circle cx="1106" cy="49" r="1.2" fill-opacity="0.48"/>
+  </g>
+
+  <circle cx="1438" cy="276" r="94" fill="url(#moon)"/>
+  <ellipse cx="1405" cy="243" rx="68" ry="62" fill="#FFFFFF" fill-opacity="0.09"/>
+  <circle cx="1468" cy="309" r="19" fill="#8277A6" fill-opacity="0.12"/>
+  <circle cx="1400" cy="294" r="12" fill="#8277A6" fill-opacity="0.1"/>
+
+  <path d="M0 712L120 639L222 684L343 551L455 653L598 497L709 616L812 521L921 648L1032 536L1147 627L1288 458L1409 624L1526 515L1647 650L1792 537L1920 635V835H0V712Z" fill="url(#farMountain)"/>
+  <path d="M0 770L126 702L252 746L392 650L526 754L649 631L793 759L940 644L1057 752L1208 604L1329 739L1480 648L1605 746L1760 632L1920 718V898H0V770Z" fill="#222337" fill-opacity="0.78"/>
+  <path d="M0 823L187 728L324 799L486 690L643 820L811 715L961 819L1124 682L1271 814L1412 720L1583 806L1752 706L1920 796V948H0V823Z" fill="url(#nearMountain)"/>
+
+  <path d="M0 750C294 710 410 792 694 758C961 727 1167 769 1412 730C1615 699 1754 722 1920 752V904H0V750Z" fill="url(#mist)" filter="url(#blurMist)"/>
+
+  <path d="M0 823C311 791 470 842 727 817C1035 788 1221 835 1470 800C1658 774 1789 789 1920 812V1200H0V823Z" fill="url(#water)"/>
+  <path d="M1304 716C1363 825 1374 967 1308 1200H1588C1519 973 1526 821 1570 714C1492 744 1383 743 1304 716Z" fill="url(#reflection)"/>
+
+  <g stroke-linecap="round">
+    <path d="M1186 870C1321 850 1486 849 1656 872" stroke="#D8CEEF" stroke-opacity="0.12" stroke-width="2"/>
+    <path d="M1262 910C1370 895 1503 896 1612 914" stroke="#D8CEEF" stroke-opacity="0.1" stroke-width="2"/>
+    <path d="M1328 954C1402 945 1491 946 1561 957" stroke="#D8CEEF" stroke-opacity="0.08" stroke-width="2"/>
+    <path d="M84 948C302 918 481 922 694 950" stroke="#8C88A7" stroke-opacity="0.09" stroke-width="2"/>
+    <path d="M154 1014C396 984 676 990 902 1018" stroke="#8C88A7" stroke-opacity="0.07" stroke-width="2"/>
+    <path d="M976 1085C1234 1051 1563 1059 1809 1092" stroke="#8C88A7" stroke-opacity="0.06" stroke-width="2"/>
+  </g>
+
+  <g fill="#07090E">
+    <path d="M0 1050L88 1005L152 1026L230 979L308 1020L403 964L481 1014L558 978L642 1028L712 987L794 1037L884 1001L966 1044L1054 994L1137 1042L1221 1006L1320 1046L1404 1018L1491 1054L1572 1007L1668 1048L1771 1012L1920 1060V1200H0V1050Z"/>
+    <path d="M160 1060L189 980L218 1060H160Z"/>
+    <path d="M205 1081L247 950L289 1081H205Z"/>
+    <path d="M1648 1080L1684 964L1720 1080H1648Z"/>
+    <path d="M1703 1097L1748 934L1793 1097H1703Z"/>
+  </g>
+</svg>

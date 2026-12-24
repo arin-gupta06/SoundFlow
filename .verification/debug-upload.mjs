@@ -1,0 +1,14 @@
+import { chromium } from "playwright";
+const browser = await chromium.launch({ executablePath: "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe", headless: true });
+const page = await browser.newPage();
+page.on("pageerror", e => console.log("PAGEERROR", e.message));
+page.on("console", m => { if (m.type() === "error") console.log("CONSOLE", m.text()); });
+await page.goto("http://127.0.0.1:3001/studio", { waitUntil: "networkidle" });
+await page.evaluate(() => { localStorage.clear(); indexedDB.deleteDatabase("soundflow-media"); });
+await page.reload({ waitUntil: "networkidle" });
+console.log("source text", await page.getByText("B / Song source").isVisible());
+console.log("file inputs", await page.locator('input[type="file"]').count());
+console.log("upload buttons", await page.getByText("Upload song").count());
+console.log("body snippet", (await page.locator("body").innerText()).slice(0, 500));
+await page.screenshot({ path: ".verification/debug-upload.png", fullPage: true });
+await browser.close();

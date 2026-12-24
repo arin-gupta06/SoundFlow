@@ -1,0 +1,111 @@
+.previewNotice {
+  position: sticky;
+  top: 0;
+  z-index: 120;
+  display: flex;
+  min-height: 38px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 0 18px;
+  border-bottom: 1px solid rgb(255 255 255 / 10%);
+  background: rgb(9 9 14 / 88%);
+  color: #aaa5b1;
+  font-family: monospace;
+  font-size: 0.58rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  backdrop-filter: blur(18px);
+}
+
+.previewNotice span {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.previewNotice i {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #f2bd6b;
+  box-shadow: 0 0 10px rgb(242 189 107 / 50%);
+}
+
+.previewNotice a {
+  color: #d5cedd;
+  text-decoration: none;
+}
+
+.statePage {
+  display: grid;
+  min-height: 100vh;
+  place-content: center;
+  padding: 24px;
+  background-image: url("/images/midnight-landscape.svg");
+  background-position: center;
+  background-size: cover;
+  color: #f5f3f8;
+  text-align: center;
+  isolation: isolate;
+}
+
+.statePage::before {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: rgb(7 7 12 / 72%);
+  content: "";
+}
+
+.stateCode {
+  color: #a78bfa;
+  font-family: monospace;
+  font-size: 0.61rem;
+  letter-spacing: 0.15em;
+}
+
+.statePage h1 {
+  margin: 16px 0 10px;
+  font-family: var(--font-display), Georgia, serif;
+  font-size: clamp(3rem, 10vw, 6rem);
+  font-weight: 500;
+  letter-spacing: -0.06em;
+}
+
+.statePage p {
+  margin: 0;
+  color: #aaa5b1;
+}
+
+.statePage a {
+  display: inline-flex;
+  min-height: 50px;
+  align-items: center;
+  justify-content: center;
+  margin: 28px auto 0;
+  padding: 0 20px;
+  border-radius: 999px;
+  background: #a78bfa;
+  color: #17131f;
+  font-size: 0.76rem;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.loader {
+  display: block;
+  width: 42px;
+  height: 42px;
+  margin: 0 auto 18px;
+  border: 1px solid rgb(255 255 255 / 14%);
+  border-top-color: #a78bfa;
+  border-radius: 50%;
+  animation: spin 0.9s linear infinite;
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .loader { animation: none; }
+}

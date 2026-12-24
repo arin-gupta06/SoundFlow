@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" fill="none">
+  <defs>
+    <linearGradient id="background" x1="130" y1="80" x2="1080" y2="1140" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B0B14"/>
+      <stop offset="0.52" stop-color="#19172B"/>
+      <stop offset="1" stop-color="#33294E"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(842 318) rotate(133.166) scale(451.218)">
+      <stop stop-color="#D8CEFF" stop-opacity="0.74"/>
+      <stop offset="0.34" stop-color="#A78BFA" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="moon" x1="760" y1="190" x2="930" y2="430" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F5F1FF"/>
+      <stop offset="1" stop-color="#B9A7E8"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="84" y1="710" x2="1110" y2="760" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8E78C8" stop-opacity="0.08"/>
+      <stop offset="0.48" stop-color="#C0B0F2" stop-opacity="0.86"/>
+      <stop offset="1" stop-color="#8B74C4" stop-opacity="0.1"/>
+    </linearGradient>
+    <filter id="soften" x="530" y="66" width="620" height="620" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="20"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="1200" fill="url(#background)"/>
+  <circle cx="842" cy="318" r="310" fill="url(#halo)" filter="url(#soften)"/>
+  <circle cx="842" cy="318" r="119" fill="url(#moon)"/>
+  <circle cx="803" cy="277" r="104" fill="#F5F1FF" fill-opacity="0.16"/>
+
+  <path d="M-80 762C117 626 227 912 432 772C637 632 703 864 906 741C1051 654 1131 683 1280 790" stroke="url(#wave)" stroke-width="3"/>
+  <path d="M-90 808C117 672 243 958 447 818C651 678 727 910 926 787C1061 704 1154 732 1290 836" stroke="url(#wave)" stroke-width="2" stroke-opacity="0.72"/>
+  <path d="M-80 858C122 722 250 1012 462 868C674 724 748 959 947 837C1081 756 1170 778 1300 890" stroke="url(#wave)" stroke-width="2" stroke-opacity="0.48"/>
+  <path d="M-60 910C143 772 270 1064 477 920C684 776 773 1009 970 887C1096 810 1188 828 1300 942" stroke="url(#wave)" stroke-width="1.5" stroke-opacity="0.32"/>
+
+  <rect x="62" y="62" width="1076" height="1076" rx="38" stroke="#F5F3F8" stroke-opacity="0.15" stroke-width="2"/>
+  <text x="92" y="124" fill="#F5F3F8" fill-opacity="0.64" font-family="Arial, sans-serif" font-size="20" letter-spacing="7">SOUNDFLOW / 001</text>
+  <text x="90" y="1018" fill="#F5F3F8" fill-opacity="0.72" font-family="Arial, sans-serif" font-size="23" letter-spacing="9">ARINVERSE</text>
+  <text x="84" y="1100" fill="#F5F3F8" font-family="Georgia, serif" font-size="76" letter-spacing="-3">Midnight Echoes</text>
+</svg>
